@@ -4,25 +4,7 @@
  */
 
 #include <mem.h>
-#include <alif/ensemble/common/ensemble_common.dtsi>
-#include <alif/ensemble/common/ensemble_rtss_he.dtsi>
-
-&syst_aclk {
-	clock-frequency = <DT_FREQ_M(160)>;
-};
-
-&syst_hclk {
-	clock-frequency = <DT_FREQ_M(80)>;
-};
-
-&syst_pclk {
-	clock-frequency = <DT_FREQ_M(40)>;
-};
-
-/* E1C I3C core clock is SYST_ACLK */
-&i3c0 {
-	clocks = <&clockctrl ALIF_I3C0_SYST_ACLK>;
-};
+#include <alif/ensemble/common/ensemble_e1c.dtsi>
 
 &itcm {
 	reg = <0x00000000 DT_SIZE_K(512)>;
