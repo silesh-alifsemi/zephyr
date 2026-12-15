@@ -22,6 +22,8 @@
 #include <zephyr/dt-bindings/clock/alif-clocks-common.h>
 #if defined(CONFIG_SOC_FAMILY_BALLETTO)
 #include <zephyr/dt-bindings/clock/alif-balletto-clocks.h>
+#elif defined(CONFIG_SOC_SERIES_E1C)
+#include <zephyr/dt-bindings/clock/alif-e1c-clocks.h>
 #else
 #include <zephyr/dt-bindings/clock/alif-ensemble-clocks.h>
 #endif
@@ -440,7 +442,9 @@ static bool alif_clock_control_get_div_info(uint32_t clk_id,
 					    uint32_t *div_off)
 {
 	switch (clk_id) {
-#ifdef CONFIG_SOC_FAMILY_ENSEMBLE
+#if defined(CONFIG_SOC_FAMILY_BALLETTO) || defined(CONFIG_SOC_SERIES_E1C)
+	/* No Balletto or E1C clock has a divider handled here yet */
+#else
 	case ALIF_CDC200_PIX_SYST_ACLK:
 	case ALIF_CDC200_PIX_CLK_400M:
 		*div_mask = GENMASK(24, 16);

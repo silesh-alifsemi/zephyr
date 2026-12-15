@@ -11,7 +11,8 @@
  * @file
  * @brief Clock IDs for Alif Ensemble SoC family
  *
- * Defines peripheral clock identifiers for the Alif Ensemble family.
+ * Defines peripheral clock identifiers for the Alif Ensemble E4, E6 and E8
+ * series. The E1C series uses alif-e1c-clocks.h.
  * Each clock ID is encoded using ALIF_CLK_CFG() macro from alif-clocks-common.h.
  */
 

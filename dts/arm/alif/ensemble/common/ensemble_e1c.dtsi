@@ -11,7 +11,7 @@
 #include <mem.h>
 #include <freq.h>
 #include <zephyr/dt-bindings/memory-attr/memory-attr-arm.h>
-#include <zephyr/dt-bindings/clock/alif-ensemble-clocks.h>
+#include <zephyr/dt-bindings/clock/alif-e1c-clocks.h>
 #include <zephyr/dt-bindings/i2c/i2c.h>
 #include <alif/ensemble/common/ensemble_rtss_he.dtsi>
 
@@ -83,13 +83,19 @@
 
 		pll_clk1: pll-clk1 {
 			compatible = "fixed-clock";
-			clock-frequency = <DT_FREQ_M(800)>;
+			clock-frequency = <DT_FREQ_M(160)>;
+			#clock-cells = <0>;
+		};
+
+		pll_clk2: pll-clk2 {
+			compatible = "fixed-clock";
+			clock-frequency = <DT_FREQ_M(120)>;
 			#clock-cells = <0>;
 		};
 
 		syst_refclk: syst-refclk {
 			compatible = "fixed-clock";
-			clock-frequency = <DT_FREQ_M(100)>;
+			clock-frequency = <DT_FREQ_M(80)>;
 			#clock-cells = <0>;
 		};
 	};
