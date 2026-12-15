@@ -201,7 +201,7 @@
 			compatible = "snps,designware-spi";
 			reg = <0x48103000 0x1000>;
 			clocks = <&clockctrl ALIF_SPI_SYST_HCLK>;
-			clock-frequency = <DT_FREQ_M(200)>;
+			clock-frequency = <DT_FREQ_M(80)>;
 			fifo-depth = <16>;
 			max-xfer-size = <32>;
 			interrupts = <137 0>;
@@ -214,7 +214,7 @@
 			compatible = "snps,designware-spi";
 			reg = <0x48104000 0x1000>;
 			clocks = <&clockctrl ALIF_SPI_SYST_HCLK>;
-			clock-frequency = <DT_FREQ_M(200)>;
+			clock-frequency = <DT_FREQ_M(80)>;
 			fifo-depth = <16>;
 			max-xfer-size = <32>;
 			interrupts = <138 0>;
@@ -227,7 +227,7 @@
 			compatible = "snps,designware-spi";
 			reg = <0x48105000 0x1000>;
 			clocks = <&clockctrl ALIF_SPI_SYST_HCLK>;
-			clock-frequency = <DT_FREQ_M(200)>;
+			clock-frequency = <DT_FREQ_M(80)>;
 			fifo-depth = <16>;
 			max-xfer-size = <32>;
 			interrupts = <139 0>;
