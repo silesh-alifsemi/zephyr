@@ -41,9 +41,21 @@
 };
 
 &soc {
-	mram: flash@80000000 {
-		compatible = "zephyr,memory-region";
-		reg = <0x80000000 DT_SIZE_K(1945)>;
-		zephyr,memory-region = "MRAM";
+	mram_flash: flash-controller@80000000 {
+		compatible = "alif,mram-flash-controller";
+		reg = <0x80000000 DT_SIZE_K(1908)>;
+		ranges;
+		#address-cells = <1>;
+		#size-cells = <1>;
+
+		mram: flash@80000000 {
+			compatible = "soc-nv-flash";
+			reg = <0x80000000 DT_SIZE_K(1908)>;
+			ranges = <0x0 0x80000000 DT_SIZE_K(1908)>;
+			#address-cells = <1>;
+			#size-cells = <1>;
+			erase-block-size = <4096>;
+			write-block-size = <16>;
+		};
 	};
 };
