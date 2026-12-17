@@ -418,6 +418,7 @@ Alif Semiconductor Platforms:
     - drivers/*/*/*alif*
     - dts/arm/alif/
     - dts/bindings/*/alif,*
+    - dts/vendor/alif/
     - include/zephyr/dt-bindings/*/alif*.h
     - scripts/west_commands/runners/alif_flash.py
     - soc/alif/
