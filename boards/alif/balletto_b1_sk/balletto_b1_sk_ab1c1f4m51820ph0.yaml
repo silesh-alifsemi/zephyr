@@ -10,5 +10,6 @@ toolchain:
   - zephyr
 supported:
   - crc
+  - flash
   - gpio
   - i2c

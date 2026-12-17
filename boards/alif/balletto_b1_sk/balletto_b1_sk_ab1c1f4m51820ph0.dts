@@ -6,6 +6,7 @@
 /dts-v1/;
 
 #include <alif/balletto/ab1c1f4m51820ph0.dtsi>
+#include <alif/ab1c1f4m51820ph0_partition.dtsi>
 #include <zephyr/dt-bindings/gpio/gpio.h>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 #include "balletto_b1_sk-pinctrl.dtsi"
